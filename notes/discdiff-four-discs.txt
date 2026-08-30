@@ -1,0 +1,60 @@
+D:/Homebrew7/pc-zerocomico-doc/_work/iso                   2862 files,   2371 distinct,    502623549 bytes
+D:/Homebrew7/pc-bloodandlace-doc/_work/iso                 6918 files,   5528 distinct,    510213970 bytes
+D:/Homebrew7/pc-grandefratello-doc/_work/iso                  0 files,      0 distinct,            0 bytes
+D:/Homebrew7/pc-lucignolo-doc/_work/iso                       8 files,      8 distinct,   1114445972 bytes
+
+-- iso  vs  iso
+   files hashing the same on both   37
+      fascio.tga                               == fascio.tga
+      camera.tga                               == camera.tga
+      puntator.p3d                             == puntator.p3d
+      paginei.tga                              == pagina.tga
+      puntator.anj                             == puntator.anj
+      fascio01.tga                             == fascio01.tga
+      BRACE.TGA                                == brace.tga
+      raggio.tga                               == fakevo01.tga
+      obj.tga                                  == obj.tga
+      instmsia.exe                             == instmsia.exe
+      Iface.p3d                                == IFACE.P3D
+      iv5setup.exe                             == iv5setup.exe
+      R51pos.p3d                               == R51pos.p3d
+      luce.tga                                 == luce.tga
+      LUCI01.TGA                               == LUCI01.TGA
+      METAL2.TGA                               == METAL2.TGA
+      Fascia.anj                               == FASCIA.ANJ
+      FASCIO02.TGA                             == fascio02.tga
+      blood01.tga                              == blood01.tga
+      setup.exe                                == setup.exe
+      SILVER.TGA                               == SILVER.TGA
+      OPZIONI.tga                              == OPZIONI.tga
+      spot.tga                                 == spot.tga
+      instmsiw.exe                             == instmsiw.exe
+      Ifacelc.p3d                              == IFACELC.P3D
+      Iface.anj                                == IFACE.ANJ
+      fmod.dll                                 == fmod.dll
+      R12pos.p3d                               == R12pos.p3d
+      BORD05.TGA                               == BORD01.TGA
+      Ifacelc.anj                              == IFACELC.ANJ
+      omni.tga                                 == omni.tga
+      Fascia.p3d                               == FASCIA.P3D
+      lago.flc                                 == acqua.FLC
+      r21_MapCam.bsp                           == room1_3acam.bsp
+      puntator.mat                             == puntator.mat
+      flare_01.tga                             == flare_01.tga
+      iface.mat                                == iface.mat
+
+-- iso  vs  iso
+   files hashing the same on both   0
+
+-- iso  vs  iso
+   files hashing the same on both   0
+
+-- iso  vs  iso
+   files hashing the same on both   0
+
+-- iso  vs  iso
+   files hashing the same on both   0
+
+-- iso  vs  iso
+   files hashing the same on both   0
+

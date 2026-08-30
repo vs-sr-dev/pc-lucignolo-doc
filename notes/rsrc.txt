@@ -1,0 +1,18 @@
+file        : _work/game/bin/release/OgrePlatform.dll
+size        : 368640
+  .rsrc     : vaddr 0x0000A000 vsize 317460 rawoff 0xA000 rawsize 319488
+  BITMAP         leaves=1    bytes=315280
+  ICON           leaves=1    bytes=296
+  DIALOG         leaves=2    bytes=1512
+  GROUP_ICON     leaves=1    bytes=20
+  total in leaves : 317108
+
+file        : _work/game/bin/release/OgrePlatform.dll.backup
+size        : 364544
+  .rsrc     : vaddr 0x0000A000 vsize 315120 rawoff 0xA000 rawsize 315392
+  BITMAP         leaves=1    bytes=312952
+  ICON           leaves=1    bytes=296
+  DIALOG         leaves=2    bytes=1494
+  GROUP_ICON     leaves=1    bytes=20
+  total in leaves : 314762
+

@@ -1,0 +1,5 @@
+header block            : 102002 bytes
+file entry array        : ABSENT -- Offset0 == Offset1, so the
+                          file-data area is zero bytes long and
+                          this installer has no payload.
+data entries            : 0

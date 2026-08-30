@@ -1,0 +1,6 @@
+file                         bytes  key  width height   bpp  desc type          
+
+files examined            0
+key accepted by both checks 0
+rejected                  0
+distinct keys             

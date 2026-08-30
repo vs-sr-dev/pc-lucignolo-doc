@@ -1,0 +1,34 @@
+primary namespace : 10 entries (8 files, 2 dirs)
+Joliet  namespace : 10 entries (8 files, 2 dirs)
+primary file bytes: 1114445972
+Joliet  file bytes: 1114445972   (delta 0)
+
+extents in primary only : 0
+extents in Joliet only  : 0
+extents in both         : 8
+of which the two namespaces spell differently: 8
+  ... differing only by letter case          : 2
+  ... differing by more than case            : 6
+
+date bytes identical in both namespaces for every shared extent: True
+
+  extent     150
+     primary: /DIRECTX9.0C/DIRECTX_9C_REO;1
+     joliet : /DirectX9.0c/directx_9c_redist.exe;1
+  extent   17296
+     primary: /INSTALLER/INSTALLER.SPFO;1
+     joliet : /Installer/Installer.spf;1
+  extent   17297
+     primary: /INSTALLER/LICENSE_IT.TXO;1
+     joliet : /Installer/license_it.txt;1
+  extent   17298
+     primary: /INSTALLER/LOGO_INSTALLEO;1
+     joliet : /Installer/logo_installer.bmp;1
+  extent   17341
+     primary: /INSTALLER/LUCIGNOLO.EXEO;1
+     joliet : /Installer/Lucignolo.exe;1
+  extent  544166
+     primary: /INSTALLER/LUCIGNOLO.ICOO;1
+     joliet : /Installer/Lucignolo.ico;1
+
+entries whose date differs between namespaces: 0

@@ -1,0 +1,42 @@
+=== primary namespace, measured against ISO 9660 ===
+entries examined                       : 10
+files with no ';1' version suffix      : 0
+file stems longer than 8 characters    : 6
+extensions longer than 3 characters    : 3
+names with more than one dot           : 0
+names containing a space               : 0
+names with a non-d-character           : 0
+directory names longer than 8 chars    : 2
+directory names containing a dot       : 1
+files that would pass ISO 9660 level 1 : 2
+   first dir_dot                 : 'DIRECTX9.0C'
+   first dir_name_gt8            : 'DIRECTX9.0C'
+   first ext_gt3                 : 'INSTALLER.SPFO;1'
+   first name_gt8                : 'DIRECTX_9C_REO;1'
+
+=== is the primary namespace just Joliet uppercased? ===
+primary path == upper(joliet path)     : 2
+differs                                : 6
+no counterpart                         : 2
+   primary        /DIRECTX9.0C/DIRECTX_9C_REO;1
+   upper(joliet)  /DIRECTX9.0C/DIRECTX_9C_REDIST.EXE;1
+   primary        /INSTALLER/INSTALLER.SPFO;1
+   upper(joliet)  /INSTALLER/INSTALLER.SPF;1
+   primary        /INSTALLER/LICENSE_IT.TXO;1
+   upper(joliet)  /INSTALLER/LICENSE_IT.TXT;1
+   primary        /INSTALLER/LOGO_INSTALLEO;1
+   upper(joliet)  /INSTALLER/LOGO_INSTALLER.BMP;1
+   primary        /INSTALLER/LUCIGNOLO.EXEO;1
+   upper(joliet)  /INSTALLER/LUCIGNOLO.EXE;1
+   primary        /INSTALLER/LUCIGNOLO.ICOO;1
+   upper(joliet)  /INSTALLER/LUCIGNOLO.ICO;1
+
+=== Joliet, measured against Joliet ===
+Joliet names longer than 64 characters : 0
+deepest directory level (root = 0)     : 1
+  (ISO 9660 allows 8 levels; Joliet's own limit is also 8)
+   level 1  /DirectX9.0c/directx_9c_redist.exe;1
+   level 1  /Installer/Installer.spf;1
+   level 1  /Installer/license_it.txt;1
+
+zero-length files                      : 0

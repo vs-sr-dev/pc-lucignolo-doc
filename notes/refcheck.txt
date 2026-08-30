@@ -1,0 +1,32 @@
+  ..\..\gdata\MScene003\wiesmannGT.car               present
+  ..\..\gdata\actors.xml                             present
+  ..\..\gdata\overlays.xml                           present
+  ..\..\media\Sentence\characters.ssd                present
+  ..\..\media\Sentence\sentence.ssd                  present
+  ..\..\media\Sound\BG\menuBG.ogg                    present
+  ..\..\media\Sound\SFX\smashingCars.ogg             present
+  ..\..\media\Sound\camera.ogg                       ABSENT
+  ..\..\media\Sound\engine.ogg                       present
+  ..\..\media\Sound\tireScreech.ogg                  present
+  ..\..\media\interface\mail.sgi                     ABSENT
+  ..\..\media\interface\phonebook.sgi                ABSENT
+  ..\..\media\interface\web.sgi                      ABSENT
+  ..\..\media\materials\textures\MiniGame\Istruzioni\1.png present
+  ..\..\media\materials\textures\MiniGame\Istruzioni\2.png present
+  ..\..\media\materials\textures\MiniGame\Istruzioni\3.png present
+  ..\..\media\materials\textures\MiniGame\Istruzioni\4.png present
+  ..\..\media\materials\textures\MiniGame\Istruzioni\5.png present
+  ..\..\media\materials\textures\MiniGame\Istruzioni\6.png present
+  ..\..\media\sound\Footsteps.wav                    ABSENT
+  ..\..\media\sound\SFX\Cel_AST.ogg                  present
+  ..\..\media\sound\SFX\Inventory_Bag_Close.ogg      present
+  ..\..\media\sound\SFX\Inventory_Bag_Open.ogg       present
+  ..\..\media\sound\SFX\Inventory_Sel_Cellulare.ogg  present
+  ..\..\media\sound\SFX\Menu_Select.ogg              present
+  ..\..\media\sound\SFX\rings.ogg                    present
+  ..\..\media\sound\sfx\Footsteps_Loop.ogg           present
+  ..\..\media\sound\sfx\Footsteps_Run_Loop.ogg       present
+
+referenced paths : 28
+present          : 23
+absent           : 5

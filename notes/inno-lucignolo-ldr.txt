@@ -1,0 +1,19 @@
+file                : _work/iso/Installer/Lucignolo.exe
+file size           : 1078935840
+table at            : 0xC988
+ID                  : b'rDlPtS\xcd\xe6\xd7{\x0b*'  OK
+Version             : 1
+TotalSize           : 1078935840   == file size
+OffsetEXE           : 1078706750
+UncompressedSizeEXE : 681984
+CRCEXE              : 0xAEA434B7
+Offset0 (header)    : 1078606773
+Offset1 (file data) : 54272
+TableCRC            : 0x1B877FD2   computed 0x1B877FD2   OK
+
+accounting, in file order:
+  stub + PE sections                0 .. 54272               54272 bytes
+  file data                     54272 .. 1078606773     1078552501 bytes
+  setup header             1078606773 .. 1078706750          99977 bytes
+  compressed setup.e32     1078706750 .. 1078935840         229090 bytes
+  sum                                                1078935840 bytes  == file size

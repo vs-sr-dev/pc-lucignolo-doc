@@ -1,0 +1,54 @@
+image size       : 1114767360 bytes = 544320 sectors of 2048  (whole: True)
+descriptors      : 3
+   sector  16  type   1  primary
+   sector  17  type   2  supplementary/enhanced
+   sector  18  type 255  terminator
+
+=== descriptor at sector 16, type 1 ===
+  system identifier             : ''   (blank)
+  volume identifier             : 'DISC 13 291107'
+  volume set identifier         : ''   (blank)
+  publisher identifier          : ''   (blank)
+  data preparer identifier      : ''   (blank)
+  application identifier        : 'WWW.BURN4FREE.COM'
+  copyright file identifier     : ''   (blank)
+  abstract file identifier      : ''   (blank)
+  bibliographic file identifier : ''   (blank)
+  volume space size             : 544319 sectors = 1114765312 bytes
+  volume set size               : 1
+  volume sequence number        : 1
+  logical block size            : 2048
+  path table                    : 48 bytes at sector 19 (L) / 20 (M)
+  creation date                 : 2007-11-29 12:36:16.22     GMT+0  raw b'2007112912361622'
+  modification date             : 2007-11-29 12:36:16.22     GMT+0  raw b'2007112912361622'
+  expiration date               : (unset)                    GMT+0  raw b'0000000000000000'
+  effective date                : (unset)                    GMT+0  raw b'0000000000000000'
+  file structure version        : 1
+  root directory record         : extent 23, 2048 bytes, 1900-00-00 00:00:00 GMT+0
+  root date raw                 : 00 00 00 00 00 00 00
+  application use (512 B)       : b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+=== descriptor at sector 17, type 2 ===
+  system identifier             : ''   (blank)
+  volume identifier             : 'Disc 13 291107'
+  volume set identifier         : ''   (blank)
+  publisher identifier          : ''   (blank)
+  data preparer identifier      : ''   (blank)
+  application identifier        : 'www.burn4free.com'
+  copyright file identifier     : ''   (blank)
+  abstract file identifier      : ''   (blank)
+  bibliographic file identifier : ''   (blank)
+  escape sequences              : b'%/@'
+  volume space size             : 544319 sectors = 1114765312 bytes
+  volume set size               : 1
+  volume sequence number        : 1
+  logical block size            : 2048
+  path table                    : 66 bytes at sector 21 (L) / 22 (M)
+  creation date                 : 2007-11-29 12:36:14.33     GMT+0  raw b'2007112912361433'
+  modification date             : 2007-11-29 12:36:14.33     GMT+0  raw b'2007112912361433'
+  expiration date               : (unset)                    GMT+0  raw b'0000000000000000'
+  effective date                : (unset)                    GMT+0  raw b'0000000000000000'
+  file structure version        : 1
+  root directory record         : extent 26, 2048 bytes, 1900-00-00 00:00:00 GMT+0
+  root date raw                 : 00 00 00 00 00 00 00
+  application use (512 B)       : b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'

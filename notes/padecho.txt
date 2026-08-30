@@ -1,0 +1,18 @@
+image bytes            : 1114767360
+a multiple of 65536    : True   (17010 whole buffers)
+declared volume ends at: 1114765312
+echo distance tested   : 65536
+
+file                              end    pad  nonzero    echo   back    fwd
+DIRECTX_9C_REO               35420904   1304     1301    True     +0     +0
+INSTALLER.SPFO               35422214   2042     2033    True     +0     +0
+LICENSE_IT.TXO               35424310   1994     1978    True     +0     +0
+LOGO_INSTALLEO               35513024   1344      662    True     +0     +0
+LUCIGNOLO.EXEO             1114450208   1760     1754    True     +0     +0
+LUCIGNOLO.ICOO             1114457662    450      447    True     +0     +0
+AUTORUN.INF                1114458200   1960     1953    True     +0     +0
+SETUP.EXE                  1114764026   1286     1282    True     +0  +2048
+
+bytes after the last file's last byte : 3334
+that region is an echo at -65536        : True
+rounding the image up to a whole 65536  : 3334 bytes needed

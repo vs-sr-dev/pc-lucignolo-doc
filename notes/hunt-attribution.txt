@@ -1,0 +1,29 @@
+files scanned            2440
+printable runs >= 3      19791816
+case sensitive           False
+
+token                hits   where
+------------------------------------------------------------------------
+7thsense                0
+7th sense              40
+      sceneini.xml +0x21
+      sceneini.xml +0x21
+      sceneini.xml +0x21
+2lite                   0
+Halifax                 0
+Mediaset                0
+RTI                    40  (+170 inside compressed/encoded files, not strings)
+      CEGUIBase.dll +0xEC538
+      CEGUIBase.dll +0xEF780
+      CEGUIBase.dll +0xEF798
+Italia 1                0
+Endemol                 0
+licen                  40
+      OgreMain.dll +0x201610
+      OgreMain.dll +0x20163D
+      OgreMain.dll +0x20825C
+copyright              40
+      CEGUIBase.dll +0xFDAC0
+      CEGUIBase.dll +0xFE7B2
+      DevIL.dll +0x92D64
+tutti i diritti         0

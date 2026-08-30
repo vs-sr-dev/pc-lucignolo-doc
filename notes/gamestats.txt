@@ -1,0 +1,114 @@
+=== dialogue ===
+  sentenceChains        : 353
+  sentences             : 1387
+  words                 : 12798
+  characters of text    : 76191
+  distinct speakers     : 69
+      Jack                 790   56.96 %
+      Eleonora              79    5.70 %
+      Lucignolo             78    5.62 %
+      Torto                 52    3.75 %
+      Viviana               45    3.24 %
+      Debora                33    2.38 %
+      Ivan                  23    1.66 %
+      Buttafuori            19    1.37 %
+  lines with a recording: 1127 = 81.3 %
+  lines without         : 260
+  recordings in SFX     : 1192
+  recordings matching no line: 72
+
+=== sequences ===
+  steps                 : 1002
+  distinct ids          : 997
+  ids defined twice     : 5  ['DeboraHard2', 'comp_liberta03', 'jack_mod_tess01', 'takeFoto', 'takeFoto1']
+  terminators (NULL)    : 372
+  links to a missing id : 1  ['appuntamento_Ivan4']
+  distinct verbs        : 49
+      startSentenceChain           215
+      changeState                  174
+      changeScene                  124
+      changeActorState              64
+      playSFX                       57
+      moveAndStart                  55
+      playDialogueAnimation         45
+      startComics                   38
+      dropFromInventory             25
+      startCameraAnimation          23
+      addLocation                   17
+      addToInventory                15
+      addNotInScene                 15
+      changeLevelToMiniGame         12
+      message                       10
+      showPDA                        9
+      playerAnimation                9
+      playMovie                      7
+      StartMiniGame                  6
+      reloadScene                    6
+      blockMovement                  6
+      enableMovement                 6
+      wantToSave                     6
+      moveTo                         5
+      runAndStart                    5
+      moveActors                     5
+      changeDress                    4
+      teleportPlayer                 4
+      null                           4
+      visibility                     4
+      moveActorsAndStart             3
+      credits                        2
+      stopSFX                        2
+      executeScript                  2
+      cantMix                        2
+      photo                          2
+      playActorAnimation             2
+                                     1
+      setMainMenu                    1
+      startInterfaceAnimation        1
+      playSceneAnimation             1
+      takePDA                        1
+      enableLuxFerent                1
+      map                            1
+      borsetta                       1
+      ATM                            1
+      blockPlayer                    1
+      miniGameVilla                  1
+      exitGame                       1
+
+=== actors and overlays ===
+  actor entries         : 108  (distinct names 108)
+  states                : 165
+  script calls          : 83
+  mesh mappings         : 51 over 35 display names
+  dialogue speakers     : 69
+      with a mesh       : 32
+      without           : 37
+  overlays.xml bytes    : 649
+  levels in it          : 1
+  overlay elements      : 1
+
+=== scenes ===
+  levels.db pairs       : 48, terminator 'databaseEnd'
+  gdata directories     : 48
+  in levels.db, not on disc : []
+  on disc, not in levels.db : []
+  distinct music tracks named: 10  ['City', 'MUSIC000', 'MUSIC001', 'MUSIC002', 'MUSIC003', 'MUSIC004', 'MUSIC008', 'MUSIC012', 'MUSIC013', 'Scene013']
+  directories that are not osm+zip+sceneini : [('MScene003', ['MScene003.osm', 'MScene003.zip', 'sceneini.xml', 'wiesmannGT.car', 'wiesmannGT.rb'])]
+  gdata files           : 148  {'.xml': 50, '.osm': 48, '.zip': 48, '.car': 1, '.rb': 1}
+
+=== audio ===
+  tracks in Sound/BG    : 20
+  tracks named by levels.db: 10
+  shipped and never named : ['MUSIC005.ogg', 'MUSIC006.ogg', 'MUSIC007.ogg', 'MUSIC009.ogg', 'MUSIC010.ogg', 'MUSIC011.ogg', 'MUSIC014.ogg', 'MUSIC015.ogg', 'Scene011.ogg', 'menuBG.ogg']
+  byte-identical groups : 3 covering 6 files
+      ['smashingCars20sec.ogg', 'SFX\\silence.ogg']
+      ['BG\\MUSIC005.ogg', 'BG\\Scene013.ogg']
+      ['SFX\\observe_auto1_0.ogg', 'SFX\\observe_auto_buttafuori.ogg']
+
+=== images ===
+  checked               : 1609
+      .dds ok       1453
+      .jpg ok         57
+      .png ok         98
+      .tga ok          1
+  magic disagreeing with the extension : 0
+

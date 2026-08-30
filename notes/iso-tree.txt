@@ -1,0 +1,18 @@
+namespace: primary
+path                                                                                 bytes    extent  recorded              tz
+/AUTORUN.INF;1                                                                          88    544169  2007-11-29 11:11:56   +4
+/DIRECTX9.0C/                                                                                     24  2007-11-29 12:36:14   +4
+/INSTALLER/                                                                                       25  2007-11-29 12:36:14   +4
+/SETUP.EXE;1                                                                        303866    544170  2007-11-28 19:43:00   +4
+/DIRECTX9.0C/DIRECTX_9C_REO;1                                                     35113704       150  2007-11-28 17:53:46   +4
+/INSTALLER/INSTALLER.SPFO;1                                                              6     17296  2007-11-06 11:18:04   +4
+/INSTALLER/LICENSE_IT.TXO;1                                                             54     17297  2007-04-16 15:17:54   +4
+/INSTALLER/LOGO_INSTALLEO;1                                                          86720     17298  2007-08-08 19:19:40   +4
+/INSTALLER/LUCIGNOLO.EXEO;1                                                     1078935840     17341  2007-11-22 00:26:50   +4
+/INSTALLER/LUCIGNOLO.ICOO;1                                                           5694    544166  2007-08-08 14:01:34   +4
+
+directories : 2
+files       : 8
+file bytes  : 1114445972
+file sectors: 544169
+image bytes : 1114767360

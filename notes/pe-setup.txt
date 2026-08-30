@@ -1,0 +1,76 @@
+file                : _work/iso/setup.exe
+size                : 303866 bytes
+e_lfanew            : 0x100
+machine             : 0x014C i386
+characteristics     : 0x818F  EXE
+COFF timestamp      : 708992537  1992-06-19 22:22:17 UTC
+linker version      : 2.25
+optional header     : 0x10B (PE32)
+image base          : 0x00400000
+entry point RVA     : 0x00009A54  in section CODE
+section alignment   : 4096 / file alignment 512
+subsystem           : 2 Windows GUI  (version 4.0)
+OS version required : 1.0
+size of image       : 81920
+checksum in header  : 0x00000000
+dll characteristics : 0x8000 TERMINAL_SERVER_AWARE
+data directories    : 16
+
+Rich header         : ABSENT
+  (absent means either a non-Microsoft linker, or a tool
+   that stripped it -- both are findings, and they differ)
+
+VS_VERSIONINFO      : at file offset 51662
+  file version      : 0.0.0.0
+  product version   : 0.0.0.0
+  strings in block  : 23
+      VS_VERSION_INFO
+      ҽﻯ
+      StringFileInfo
+      040904e4
+      r-
+      Comments
+      This installation was built with Inno Setup.
+      =
+      CompanyName
+      7thsense                                                    
+      ¢=
+      FileDescription
+      Lucignolo Setup                                             
+      FileVersion
+                          
+      îe
+      LegalCopyright
+                                                                                                          
+      VarFileInfo
+      Translation
+      ЉӤ㼼浸⁬敶獲潩㵮ㄢ〮•湥潣楤杮∽呕ⵆ∸猠慴摮污湯㵥礢獥㼢ാ㰊獡敳扭祬砠汭獮∽牵㩮捳敨慭⵳業牣獯景⵴潣㩭獡⹭ㅶ•慭楮敦瑳敖獲潩㵮ㄢ〮ഢ †砠汭獮愺浳㍶∽牵㩮捳敨慭⵳業牣獯景⵴潣㩭獡⹭㍶㸢਍愼獳浥汢䥹敤瑮瑩൹ †渠浡㵥䨢⹒湉潮匮瑥灵ഢ †瀠潲散獳牯牁档瑩捥畴敲∽㡸∶਍††敶獲潩㵮ㄢ〮〮〮ഢ †琠灹㵥眢湩㈳⼢ാ㰊敤捳楲瑰潩㹮湉潮匠瑥灵⼼敤捳楲瑰潩㹮਍搼灥湥敤据㹹਍††搼灥湥敤瑮獁敳扭祬ാ †††㰠獡敳扭祬摉湥楴祴਍††††††祴数∽楷㍮∲਍††††††慮敭∽楍牣獯景⹴楗摮睯⹳潃浭湯䌭湯牴汯≳਍††††††敶獲潩㵮㘢〮〮〮ഢ †††††瀠潲散獳牯牁档瑩捥畴敲∽㡸∶਍††††††異汢捩敋呹歯湥∽㔶㔹㙢ㄴ㐴捣ㅦ晤ഢ †††††氠湡畧条㵥⨢ഢ †††⼠ാ †㰠搯灥湥敤瑮獁敳扭祬ാ㰊搯灥湥敤据㹹਍琼畲瑳湉潦砠汭獮∽牵㩮捳敨慭⵳業牣獯景⵴潣㩭獡⹭㍶㸢਍††猼捥牵瑩㹹਍††††爼煥敵瑳摥牐癩汩来獥ാ †††††㰠敲畱獥整䕤數畣楴湯敌敶⁬敬敶㵬愢䥳癮歯牥•†††††甠䅩捣獥㵳昢污敳⼢ാ †††㰠爯煥敵瑳摥牐癩汩来獥ാ †㰠猯捥牵瑩㹹਍⼼牴獵䥴普㹯਍愼浳㍶愺灰楬慣楴湯ാ †㰠獡癭㨳楷摮睯即瑥楴杮⁳浸湬㵳栢瑴㩰⼯捳敨慭⹳業牣獯景⹴潣⽭䵓⽉〲㔰圯湩潤獷敓瑴湩獧㸢਍††††搼楰睁牡㹥牴敵⼼灤䅩慷敲ാ †㰠愯浳㍶眺湩潤獷敓瑴湩獧ാ㰊愯浳㍶愺灰楬慣楴湯ാ㰊愯獳浥汢㹹਍䅐䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁䥄䝎䅐䑄义塇偘䑁湉潮匠瑥灵匠瑥灵䐠瑡⁡㔨㈮ㄮ)
+      ﴤ┵侳
+      鬁嵱
+
+section         vaddr      vsize     rawoff    rawsize  entropy  flags
+CODE       0x00001000      37228 0x00000400      37376    6.565  CODE,EXECUTE,READ
+DATA       0x0000B000        588 0x00009600       1024    2.734  INITIALIZED_DATA,READ,WRITE
+BSS        0x0000C000       3656 0x00009A00          0    0.000  READ,WRITE
+.idata     0x0000D000       2384 0x00009A00       2560    4.431  INITIALIZED_DATA,READ,WRITE
+.tls       0x0000E000          8 0x0000A400          0    0.000  READ,WRITE
+.rdata     0x0000F000         24 0x0000A400        512    0.204  INITIALIZED_DATA,SHARED,READ
+.reloc     0x00010000       2228 0x0000A600          0    0.000  INITIALIZED_DATA,SHARED,READ
+.rsrc      0x00011000      11284 0x0000A600      11776    4.233  INITIALIZED_DATA,SHARED,READ
+sum of raw section sizes: 53248 of 303866 file bytes (17.52 %)
+bytes after the last section: 249594
+
+imports: 8 DLLs
+  kernel32.dll           28 functions
+  user32.dll              1 functions
+  oleaut32.dll            5 functions
+  advapi32.dll            5 functions
+  kernel32.dll           43 functions
+  user32.dll             12 functions
+  comctl32.dll            1 functions
+  advapi32.dll            1 functions
+  total imported functions: 96
+
+packer / protection magic scan: no hit
+first code section entropy: 6.565  (plain compiled code)
+entry point is in       : CODE

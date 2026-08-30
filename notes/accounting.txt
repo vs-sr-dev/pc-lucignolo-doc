@@ -1,0 +1,40 @@
+=== the image ===
+image bytes                        1114767360
+sectors of 2048                        544320   remainder 0
+multiple of 65,536                       True   17010 x 64 KiB
+files in the ISO                            8
+bytes in those files               1114445972   99.9712 % of the image
+
+  Lucignolo.exe                  1078935840    96.7857 % of the image
+  directx_9c_redist.exe            35113704     3.1499 % of the image
+  setup.exe                          303866     0.0273 % of the image
+  logo_installer.bmp                  86720     0.0078 % of the image
+  Lucignolo.ico                        5694     0.0005 % of the image
+  autorun.inf                            88     0.0000 % of the image
+  license_it.txt                         54     0.0000 % of the image
+  Installer.spf                           6     0.0000 % of the image
+
+=== the install ===
+files written                            2440
+bytes written                      1411108085
+expansion over the image               1.2658x
+installer payload compressed       1078552501
+compression ratio                      1.3083x
+
+=== the expanded tree ===
+resource archives                          55
+their size as files                 732994337   51.945 % of the install
+members inside them                      2991
+their uncompressed size            1457247171
+archive ratio                          1.9881x
+EXPANDED TREE                      2135360919
+expansion over the image               1.9155x
+
+=== what the expanded tree is made of ===
+DDS textures inside archives       1089630304   51.028 % of the expanded tree
+   as a count                            1153
+video                               295563076   13.841 % of the expanded tree
+Ogg Vorbis audio                     89194854   4.177 % of the expanded tree
+the game executable                    492032   0.02304 % of the expanded tree
+                                              0.03487 % of the install
+everything in bin/                   11922644   0.558 % of the expanded tree

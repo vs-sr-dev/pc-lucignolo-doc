@@ -1,0 +1,17 @@
+file                 audio B     video B  audio %   frames  a.rate    ch  bits
+bondage.avi          5990428    23923130   20.00%      468   48000     2    16
+credits.avi         17544532    51149826   25.50%     2056   32000     2    16
+movie0.avi           4810664    13403256   26.37%      451   32000     2    16
+movie1.avi           9203248    33934992   21.31%      719   48000     2    16
+movie2.avi           5760028    24981808   18.72%      450   48000     2    16
+movie3.avi           5760028    20406658   21.99%      450   48000     2    16
+parkour.avi          8627244    37493238   18.69%      674   48000     2    16
+speed.avi            7449636    24762608   23.10%      582   48000     2    16
+
+files                : 8
+total bytes          : 295563076
+audio bytes          : 65145808   22.041 %
+video bytes          : 230055516   77.836 %
+container overhead   : 361752   0.122 %
+frames               : 5850
+bytes of picture per frame : 39326

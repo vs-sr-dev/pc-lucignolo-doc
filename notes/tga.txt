@@ -1,0 +1,10 @@
+file            : _work/game/media/gui/TaharezLook.tga
+size            : 61942 bytes
+id field length : 0  b''
+colour map type : 0  (0 entries of 0 bits)
+image type      : 10 RLE true colour
+dimensions      : 256 x 256, 32 bits per pixel
+descriptor      : 0x08  alpha bits 8  origin 0
+v2 footer       : True
+pixel bytes     : 262144
+expected size   : 262188  -> differs by -200246

@@ -1,0 +1,39 @@
+local time (UTC+1)     source          what                     note
+----------------------------------------------------------------------------------------------------
+1992-06-19 23:22:17    PE link         setup.exe                1992-06-19 22:22:17 UTC
+1992-06-19 23:22:17    PE link         Lucignolo.exe            1992-06-19 22:22:17 UTC
+2001-08-18 02:42:57    PE link         directx_9c_redist.exe    2001-08-18 01:42:57 UTC  (+3346.1 days)
+2003-11-18 01:29:04    PE link         zlib1.dll                2003-11-18 00:29:04 UTC  (+821.9 days)
+2005-10-29 02:43:51    PE link         DevIL.dll                2005-10-29 01:43:51 UTC  (+711.1 days)
+2005-10-29 02:43:56    PE link         ILU.dll                  2005-10-29 01:43:56 UTC  (+5 s)
+2005-10-29 02:44:02    PE link         ILUT.dll                 2005-10-29 01:44:02 UTC  (+6 s)
+2006-02-14 05:58:02    PE link         audiere.dll              2006-02-14 04:58:02 UTC  (+108.1 days)
+2006-03-10 05:53:20    PE link         cg.dll                   2006-03-10 04:53:20 UTC  (+24.0 days)
+2006-03-11 14:50:40    PE link         CEGUIBase.dll            2006-03-11 13:50:40 UTC  (+33.0 h)
+2006-03-11 14:50:52    PE link         CEGUITaharezLook.dll     2006-03-11 13:50:52 UTC  (+12 s)
+2006-03-11 14:50:56    PE link         CEGUIFalagardBase.dll    2006-03-11 13:50:56 UTC  (+4 s)
+2006-03-11 14:50:58    PE link         CEGUIWindowsLook.dll     2006-03-11 13:50:58 UTC  (+2 s)
+2006-05-25 05:32:36    PE link         Newton.dll               2006-05-25 04:32:36 UTC  (+74.6 days)
+2006-11-12 11:44:56    PE link         OgreMain.dll             2006-11-12 10:44:56 UTC  (+171.3 days)
+2006-11-12 11:55:01    PE link         Plugin_BSPSceneManager.dll 2006-11-12 10:55:01 UTC  (+10 min)
+2006-11-12 11:55:36    PE link         Plugin_CgProgramManager.dll 2006-11-12 10:55:36 UTC  (+35 s)
+2006-11-12 11:56:14    PE link         Plugin_OctreeSceneManager.dll 2006-11-12 10:56:14 UTC  (+38 s)
+2006-11-12 11:57:14    PE link         Plugin_ParticleFX.dll    2006-11-12 10:57:14 UTC  (+60 s)
+2006-11-12 11:59:27    PE link         OgreGUIRenderer.dll      2006-11-12 10:59:27 UTC  (+2 min)
+2006-11-12 12:00:27    PE link         RenderSystem_Direct3D9.dll 2006-11-12 11:00:27 UTC  (+60 s)
+2006-11-12 12:03:16    PE link         RenderSystem_GL.dll      2006-11-12 11:03:16 UTC  (+3 min)
+2006-11-12 12:05:49    PE link         OgrePlatform.dll         2006-11-12 11:05:49 UTC  (+3 min)
+2006-11-12 12:05:49    PE link         OgrePlatform.dll.backup  2006-11-12 11:05:49 UTC
+2007-04-16 15:17:54    ISO records     1 entry                  GMT+4 quarter-hours; /INSTALLER/LICENSE_IT.TXO;1  (+155.1 days)
+2007-08-08 14:01:34    ISO records     1 entry                  GMT+4 quarter-hours; /INSTALLER/LUCIGNOLO.ICOO;1  (+113.9 days)
+2007-08-08 19:19:40    ISO records     1 entry                  GMT+4 quarter-hours; /INSTALLER/LOGO_INSTALLEO;1  (+5.3 h)
+2007-11-06 11:18:04    ISO records     1 entry                  GMT+4 quarter-hours; /INSTALLER/INSTALLER.SPFO;1  (+89.7 days)
+2007-11-21 22:27:53    PE link         Lucignolo.exe            2007-11-21 21:27:53 UTC  (+15.5 days)
+2007-11-22 00:26:50    ISO records     1 entry                  GMT+4 quarter-hours; /INSTALLER/LUCIGNOLO.EXEO;1  (+119 min)
+2007-11-28 17:53:46    ISO records     1 entry                  GMT+4 quarter-hours; /DIRECTX9.0C/DIRECTX_9C_REO;1  (+6.7 days)
+2007-11-28 19:43:00    ISO records     1 entry                  GMT+4 quarter-hours; /SETUP.EXE;1  (+109 min)
+2007-11-29 11:11:56    ISO records     1 entry                  GMT+4 quarter-hours; /AUTORUN.INF;1  (+15.5 h)
+2007-11-29 12:36:14    ISO records     2 entries                GMT+4 quarter-hours; /DIRECTX9.0C, ...  (+84 min)
+2007-11-29 12:36:16    ISO volume      creation date            GMT+0 quarter-hours, raw b'2007112912361622'  (+2 s)
+
+35 dated events

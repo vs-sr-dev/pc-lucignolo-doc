@@ -1,0 +1,16 @@
+file             : _work/iso/Installer/logo_installer.bmp
+size             : 86720 bytes
+signature        : b'BM'
+declared size    : 86720   == actual
+reserved         : 0, 0
+pixel data at    : 54
+DIB header size  : 40
+dimensions       : 92 x 314, 24 bpp, 1 plane(s)
+compression      : 0 BI_RGB (none)
+palette entries  : 0 used, 0 important
+row stride       : 276   (92 * 24 bits rounded up to 4 bytes)
+pixel bytes      : 86664
+biSizeImage      : 86666   differs by +2
+pixel offset + pixels : 86718   file is 86720   differs by +2
+trailing bytes   : 2  0000   all zero: True
+

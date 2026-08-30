@@ -1,0 +1,10 @@
+media tree            : _work/game/media
+files                 : 2263
+bytes                 : 612672400
+
+                         files          bytes   % files   % bytes
+SDK sample content         106        4371204    4.684%    0.713%
+   demo name                50         461318
+   media.cfg mesh            2        1507241
+   sdk directory            54        2402645
+the game's own            2157      608301196   95.316%   99.287%

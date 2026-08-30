@@ -1,0 +1,115 @@
+D:/Homebrew7/pc-zerocomico-doc/_work/iso                   2862 files,   2371 distinct,    502623549 bytes
+D:/Homebrew7/pc-bloodandlace-doc/_work/iso                 6918 files,   5528 distinct,    510213970 bytes
+D:/Homebrew7/pc-grandefratello-doc/_work/cab               2934 files,   2455 distinct,    171725776 bytes
+_work/game                                                 2440 files,   2419 distinct,   1411108085 bytes
+
+-- iso  vs  iso
+   files hashing the same on both   37
+      fascio.tga                               == fascio.tga
+      camera.tga                               == camera.tga
+      puntator.p3d                             == puntator.p3d
+      paginei.tga                              == pagina.tga
+      puntator.anj                             == puntator.anj
+      fascio01.tga                             == fascio01.tga
+      BRACE.TGA                                == brace.tga
+      raggio.tga                               == fakevo01.tga
+      obj.tga                                  == obj.tga
+      instmsia.exe                             == instmsia.exe
+      Iface.p3d                                == IFACE.P3D
+      iv5setup.exe                             == iv5setup.exe
+      R51pos.p3d                               == R51pos.p3d
+      luce.tga                                 == luce.tga
+      LUCI01.TGA                               == LUCI01.TGA
+      METAL2.TGA                               == METAL2.TGA
+      Fascia.anj                               == FASCIA.ANJ
+      FASCIO02.TGA                             == fascio02.tga
+      blood01.tga                              == blood01.tga
+      setup.exe                                == setup.exe
+      SILVER.TGA                               == SILVER.TGA
+      OPZIONI.tga                              == OPZIONI.tga
+      spot.tga                                 == spot.tga
+      instmsiw.exe                             == instmsiw.exe
+      Ifacelc.p3d                              == IFACELC.P3D
+      Iface.anj                                == IFACE.ANJ
+      fmod.dll                                 == fmod.dll
+      R12pos.p3d                               == R12pos.p3d
+      BORD05.TGA                               == BORD01.TGA
+      Ifacelc.anj                              == IFACELC.ANJ
+      omni.tga                                 == omni.tga
+      Fascia.p3d                               == FASCIA.P3D
+      lago.flc                                 == acqua.FLC
+      r21_MapCam.bsp                           == room1_3acam.bsp
+      puntator.mat                             == puntator.mat
+      flare_01.tga                             == flare_01.tga
+      iface.mat                                == iface.mat
+   basenames on both discs          348
+   ... of which the bytes differ    319
+      acqua.flc
+      acqua.tga
+      acqua2.flc
+      anello.tga
+      assi.tga
+      autorun.inf
+      barback.tga
+      barface.tga
+      barface_000.tga
+      barface_001.tga
+      barface_002.tga
+      barface_003.tga
+      barfront.tga
+      base02.tga
+      base03.tga
+      base04.tga
+      bord01.tga
+      bord02.tga
+      bord03.tga
+      bord04.tga
+      bord05.tga
+      bordi.tga
+      brace.tga
+      c111.anj
+      c111.p3d
+      c112.anj
+      c112.p3d
+      c121.anj
+      c121.p3d
+      c131.anj
+      c131.mat
+      c131.p3d
+      c211.anj
+      c211.p3d
+      c2110.anj
+      c2110.p3d
+      c2111.anj
+      c2111.p3d
+      c2112.anj
+      c2112.p3d
+
+-- iso  vs  cab
+   files hashing the same on both   0
+   basenames on both discs          1
+   ... of which the bytes differ    1
+      fmod.dll
+
+-- iso  vs  game
+   files hashing the same on both   0
+   basenames on both discs          0
+   ... of which the bytes differ    0
+
+-- iso  vs  cab
+   files hashing the same on both   0
+   basenames on both discs          1
+   ... of which the bytes differ    1
+      fmod.dll
+
+-- iso  vs  game
+   files hashing the same on both   0
+   basenames on both discs          1
+   ... of which the bytes differ    1
+      credits.avi
+
+-- cab  vs  game
+   files hashing the same on both   0
+   basenames on both discs          0
+   ... of which the bytes differ    0
+

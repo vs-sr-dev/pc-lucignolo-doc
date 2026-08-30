@@ -1,0 +1,22 @@
+files written : 2440
+MD5 mismatches: 22
+   {app}\bin\release\audiere.dll
+   {app}\bin\release\CEGUIBase.dll
+   {app}\bin\release\CEGUIFalagardBase.dll
+   {app}\bin\release\CEGUITaharezLook.dll
+   {app}\bin\release\CEGUIWindowsLook.dll
+   {app}\bin\release\cg.dll
+   {app}\bin\release\DevIL.dll
+   {app}\bin\release\ILU.dll
+   {app}\bin\release\ILUT.dll
+   {app}\bin\release\Lucignolo.exe
+   {app}\bin\release\Newton.dll
+   {app}\bin\release\OgreGUIRenderer.dll
+   {app}\bin\release\OgreMain.dll
+   {app}\bin\release\OgrePlatform.dll
+   {app}\bin\release\OgrePlatform.dll.backup
+   {app}\bin\release\Plugin_BSPSceneManager.dll
+   {app}\bin\release\Plugin_CgProgramManager.dll
+   {app}\bin\release\Plugin_OctreeSceneManager.dll
+   {app}\bin\release\Plugin_ParticleFX.dll
+   {app}\bin\release\RenderSystem_Direct3D9.dll

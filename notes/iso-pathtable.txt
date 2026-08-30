@@ -1,0 +1,5 @@
+L path table at sector 19, 48 bytes  (primary namespace)
+    1  parent   1  extent      23  xa 0  '\x00'
+    2  parent   1  extent      24  xa 0  'DIRECTX9.0C'
+    3  parent   1  extent      25  xa 0  'INSTALLER'
+entries: 3

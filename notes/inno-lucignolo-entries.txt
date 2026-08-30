@@ -1,0 +1,12 @@
+header block            : 410756 bytes
+file entry array starts : 22973
+file entry array ends   : 321085
+file entries            : 2440
+data entries            : 2440
+locations are 0..N-1    : True
+every location in range : True
+data entries unreferenced: 0
+fixed part of the record: [79]
+distinct chunks         : 1
+   start_offset            0  compressed   1078552497  2440 files
+sum of OriginalSize     : 1411108085

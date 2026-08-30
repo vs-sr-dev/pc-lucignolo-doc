@@ -1,0 +1,74 @@
+# Nothing from the disc is committed here. Ever.
+
+# Session input and working trees
+prompt.txt
+_work/
+extract/
+__pycache__/
+*.pyc
+
+# Disc images
+*.iso
+*.bin
+*.img
+*.cue
+*.ccd
+*.sub
+
+# Anything extracted from the image or from the installer
+*.exe
+*.dll
+*.ocx
+*.spf
+*.msi
+*.cab
+*.inf
+
+# Raster and icons
+*.ico
+*.bmp
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.tga
+*.pcx
+
+# Audio
+*.wav
+*.ogg
+*.mp3
+*.wma
+*.mid
+
+# Video
+*.avi
+*.mpg
+*.mpeg
+*.m1v
+*.wmv
+*.asf
+*.mov
+*.bik
+*.smk
+*.flc
+*.fli
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.gz
+
+# TRAP, READ BEFORE ADDING ANYTHING ABOVE
+#
+# notes/*.txt is the saved output of every run the documents cite and MUST be
+# committed. license_it.txt and autorun.inf are files *of the disc* and must
+# not be. Therefore .txt and .inf are handled by NAME, never by extension:
+# *.inf is ignored above and notes/ contains none; if that ever changes,
+# un-ignore notes/ explicitly rather than relaxing the pattern.
+#
+# The same rule applies to anything the installer turns out to contain: if the
+# game ships dialogue or script as .txt, ignore it by name or by directory,
+# never by extension, or the notes disappear with it.
+license_it.txt

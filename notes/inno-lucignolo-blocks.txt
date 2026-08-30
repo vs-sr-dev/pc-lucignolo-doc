@@ -1,0 +1,23 @@
+=== setup header at 1078606773 ===
+  identification    : b'Inno Setup Setup Data (5.2.1)'  (padding all NUL: True)
+  header CRC        : 0xBC190AD9 computed 0xBC190AD9  OK
+  stored_size       : 41128 (framed)
+  compressed flag   : 1  (LZMA1)
+  chunks of 4096     : 11, 0 with a bad CRC
+  LZMA1 properties  : 0x5D  lc=3 lp=0 pb=2 dict=2097152
+  unframed          : 41084 bytes
+  decompressed      : 410756 bytes
+  ratio             : 9.9696x
+
+=== setup.e32 at 1078706750 ===
+  header CRC        : 0xBC66B355 computed 0xBC66B355  OK
+  stored_size       : 229081 (framed)
+  compressed flag   : 1  (LZMA1)
+  chunks of 4096     : 56, 0 with a bad CRC
+  LZMA1 properties  : 0x5D  lc=3 lp=0 pb=2 dict=2097152
+  unframed          : 228857 bytes
+  decompressed      : 681984 bytes
+  ratio             : 2.9769x
+  matches UncompressedSizeEXE : True
+  CRC-32 of result  : 0x5B0D628A  declared 0xAEA434B7  MISMATCH
+

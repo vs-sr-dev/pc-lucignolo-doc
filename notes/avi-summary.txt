@@ -1,0 +1,25 @@
+file                 bytes  duration   frames     fps codec          WxH      kbit/s
+bondage.avi       29946138      0:31.2      468   15.00 cvid       512x512        7678
+credits.avi       68803162      2:17.1     2056   15.00 cvid       512x512        4016
+movie0.avi        18245708      0:37.6      451   12.00 cvid       512x512        3884
+movie1.avi        43182868      0:47.9      719   15.00 cvid       512x512        7207
+movie2.avi        30773552      0:30.0      450   15.00 cvid       512x512        8206
+movie3.avi        26198402      0:30.0      450   15.00 cvid       512x512        6986
+parkour.avi       46162950      0:44.9      674   15.00 cvid       512x512        8219
+speed.avi         32250296      0:38.8      582   15.00 cvid       512x512        6650
+
+files            : 8
+bytes            : 295563076
+frames           : 5850
+runtime          : 397.5 s = 6 min 37.5 s
+mean bitrate     : 5948 kbit/s
+
+file           audio      format                 video stream
+bondage.avi    48000Hz    PCM 2ch 16bit 1536kbit/s cvid 24bpp handler 'cvid'
+credits.avi    32000Hz    PCM 2ch 16bit 1024kbit/s cvid 24bpp handler 'cvid'
+movie0.avi     32000Hz    PCM 2ch 16bit 1024kbit/s cvid 24bpp handler 'cvid'
+movie1.avi     48000Hz    PCM 2ch 16bit 1536kbit/s cvid 24bpp handler 'cvid'
+movie2.avi     48000Hz    PCM 2ch 16bit 1536kbit/s cvid 24bpp handler 'cvid'
+movie3.avi     48000Hz    PCM 2ch 16bit 1536kbit/s cvid 24bpp handler 'cvid'
+parkour.avi    48000Hz    PCM 2ch 16bit 1536kbit/s cvid 24bpp handler 'cvid'
+speed.avi      48000Hz    PCM 2ch 16bit 1536kbit/s cvid 24bpp handler 'cvid'

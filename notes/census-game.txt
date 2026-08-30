@@ -1,0 +1,146 @@
+=== by extension ===
+ext       count         bytes    share        min        max       mean H(mean)
+.zip         55     732994337   51.94%       1219   34945158   13327169   7.945
+.avi          8     295563076   20.95%   18245708   68803162   36945384   6.304
+.dds        300     105655464    7.49%        160    2793600     352184   4.555
+.ogg       1215      89194854    6.32%       2774    7248810      73411   7.930
+.mesh       119      61866810    4.38%       2119    1369358     519889   6.646
+.osm         48      55296596    3.92%       1415   24209178    1152012   3.931
+.skeleton    115      49454575    3.50%      16999    1549585     430039   6.040
+.dll         20      11027968    0.78%      13312    2693632     551398   5.994
+.png         75       6286804    0.45%        261    1335872      83824   7.791
+.ttf          8       1081652    0.08%      11236     398372     135206   6.325
+.xml         52        521940    0.04%        459      49293      10037   4.901
+.exe          1        492032    0.03%     492032     492032     492032   6.186
+.backup       1        364544    0.03%     364544     364544     364544   4.334
+.ssd          2        244888    0.02%       2816     242072     122444   4.682
+.sgi          4        208895    0.01%       1415     167147      52223   4.617
+.material    200        192012    0.01%        118      28766        960   4.466
+.looknfeel      1        179901    0.01%     179901     179901     179901   4.363
+.tga          1         61942    0.00%      61942      61942      61942   5.176
+.overlay     83         60914    0.00%        155       4134        733   4.701
+.hlsl        22         45525    0.00%        360       5398       2069   5.192
+.cg          21         42516    0.00%        128       7929       2024   4.968
+.glsl        25         40411    0.00%        176       3947       1616   5.127
+.layout       4         37066    0.00%       4221      18923       9266   5.042
+.log          2         35270    0.00%         78      35192      17635   4.855
+.xsd          5         26822    0.00%       1475      18597       5364   4.916
+.imageset      1         18927    0.00%      18927      18927      18927   5.122
+.rb           1         18875    0.00%      18875      18875      18875   4.843
+.compositor      1         14177    0.00%      14177      14177      14177   4.135
+.program     13         12879    0.00%        464       2450        990   4.792
+.particle      4         10639    0.00%        798       7928       2659   4.183
+.frag         4          9442    0.00%       1756       3202       2360   5.138
+.vert         4          8925    0.00%       1035       3674       2231   5.259
+.scheme       2          7742    0.00%       2545       5197       3871   4.944
+.source       2          6343    0.00%       3054       3289       3171   4.714
+.ico          1          5694    0.00%       5694       5694       5694   3.149
+.controls      1          4299    0.00%       4299       4299       4299   5.056
+.asm          2          3683    0.00%       1521       2162       1841   4.755
+.car          1          2854    0.00%       2854       2854       2854   4.840
+.cfg          4          1858    0.00%        273        842        464   4.812
+.inc          1          1156    0.00%       1156       1156       1156   4.939
+(none)        1          1102    0.00%       1102       1102       1102   5.103
+.db           1           972    0.00%        972        972        972   3.839
+.fontdef      3           710    0.00%         98        465        236   4.602
+.font         3           523    0.00%        162        182        174   5.096
+.config       2           278    0.00%        138        140        139   5.251
+.xsx          1           193    0.00%        193        193        193   4.867
+
+extensions: 46   files: 2440   bytes: 1411108085
+
+=== by directory ===
+directory                                                   count         bytes    share
+bin/release                                                    29      11922644    0.84%
+gdata                                                           2         47514    0.00%
+gdata/MScene001                                                 3      31008002    2.20%
+gdata/MScene002                                                 3      19586761    1.39%
+gdata/MScene003                                                 5      26070824    1.85%
+gdata/MScene004                                                 3      16695187    1.18%
+gdata/MScene005                                                 3      30550902    2.17%
+gdata/Scene000                                                  3          3449    0.00%
+gdata/Scene001                                                  3      26086168    1.85%
+gdata/Scene002                                                  3       5066991    0.36%
+gdata/Scene003                                                  3       7018130    0.50%
+gdata/Scene004                                                  3       8705246    0.62%
+gdata/Scene005                                                  3      31350339    2.22%
+gdata/Scene006                                                  3       5559696    0.39%
+gdata/Scene007                                                  3      27042840    1.92%
+gdata/Scene008                                                  3       6213104    0.44%
+gdata/Scene009                                                  3       3601424    0.26%
+gdata/Scene010                                                  3       4250766    0.30%
+gdata/Scene011                                                  3      26929516    1.91%
+gdata/Scene012                                                  3      11367240    0.81%
+gdata/Scene013                                                  3      38126321    2.70%
+gdata/Scene014                                                  3      14588226    1.03%
+gdata/Scene015                                                  3      10389191    0.74%
+gdata/Scene016                                                  3      50495753    3.58%
+gdata/Scene017                                                  3      19081671    1.35%
+gdata/Scene018                                                  3       8110324    0.57%
+gdata/Scene019                                                  3      18775986    1.33%
+gdata/Scene020                                                  3      21364583    1.51%
+gdata/Scene021                                                  3       7783240    0.55%
+gdata/Scene022                                                  3       7614808    0.54%
+gdata/Scene023                                                  3       6085717    0.43%
+gdata/Scene024                                                  3       6932284    0.49%
+gdata/Scene025                                                  3       5216852    0.37%
+gdata/Scene026                                                  3      31121338    2.21%
+gdata/Scene027                                                  3      23146724    1.64%
+gdata/Scene028                                                  3      10921537    0.77%
+gdata/Scene029                                                  3      22399680    1.59%
+gdata/Scene030                                                  3      13076496    0.93%
+gdata/Scene031                                                  3       6898718    0.49%
+gdata/Scene032                                                  3       7043033    0.50%
+gdata/Scene033                                                  3      15378735    1.09%
+gdata/Scene034                                                  3      25424126    1.80%
+gdata/Scene035                                                  3      16719405    1.18%
+gdata/Scene036                                                  3      12686843    0.90%
+gdata/Scene037                                                  3      27791721    1.97%
+gdata/Scene038                                                  3      30880629    2.19%
+gdata/Scene039                                                  3      18612289    1.32%
+gdata/Scene040                                                  3       3675039    0.26%
+gdata/Scene041                                                  3       9205791    0.65%
+gdata/Scene042                                                  3       9811882    0.70%
+media/DeferredShadingMedia                                     17         22656    0.00%
+media/DeferredShadingMedia/DeferredShading/material/glsl        6         11476    0.00%
+media/DeferredShadingMedia/DeferredShading/material/hlsl        6         12247    0.00%
+media/DeferredShadingMedia/DeferredShading/post/glsl            9         22935    0.00%
+media/DeferredShadingMedia/DeferredShading/post/hlsl            9         24664    0.00%
+media/Interface                                                 4        208895    0.01%
+media/Sentence                                                  2        244888    0.02%
+media/Sound                                                     3         38624    0.00%
+media/Sound/BG                                                 20      38844543    2.75%
+media/Sound/SFX                                              1192      50311687    3.57%
+media/fonts                                                    11       1082362    0.08%
+media/gui                                                      22        346288    0.02%
+media/materials/programs                                       51         85987    0.01%
+media/materials/scripts                                       166        174798    0.01%
+media/materials/textures                                       18       4198209    0.30%
+media/materials/textures/2D                                     2       1336133    0.09%
+media/materials/textures/Credits                                1        696448    0.05%
+media/materials/textures/Icon                                   1          5694    0.00%
+media/materials/textures/MiniGame                               1        200654    0.01%
+media/materials/textures/MiniGame/Bus                          23        336733    0.02%
+media/materials/textures/MiniGame/Destruction                   3         12101    0.00%
+media/materials/textures/MiniGame/FastFourious                  1         14307    0.00%
+media/materials/textures/MiniGame/Istruzioni                   12       5347072    0.38%
+media/materials/textures/MiniGame/Parachute                     1          4735    0.00%
+media/materials/textures/MiniGame/Parkour                       7         83808    0.01%
+media/materials/textures/MiniGame/VillaFPS                      9        575167    0.04%
+media/materials/textures/Options                                6        541436    0.04%
+media/materials/textures/PDA                                   10       5413120    0.38%
+media/materials/textures/Pointer                               21         45696    0.00%
+media/materials/textures/Save                                   7       3765000    0.27%
+media/materials/textures/actors                                91      70454656    4.99%
+media/materials/textures/comics                                62      11134592    0.79%
+media/materials/textures/inGameInterface                       30       1225473    0.09%
+media/materials/textures/inventoryIcons                        30         79616    0.01%
+media/materials/textures/maps                                  10       1254656    0.09%
+media/materials/textures/take                                  30       5222656    0.37%
+media/models                                                  234     111321385    7.89%
+media/overlays                                                116         88621    0.01%
+media/packs                                                     7       2308667    0.16%
+media/particle                                                  4         10639    0.00%
+media/video                                                     8     295563076   20.95%
+
+directories holding at least one file: 91

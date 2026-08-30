@@ -1,0 +1,56 @@
+file                : _work/game/bin/release/Lucignolo.exe
+size                : 492032 bytes
+e_lfanew            : 0x100
+machine             : 0x014C i386
+characteristics     : 0x010F  EXE
+COFF timestamp      : 1195680473  2007-11-21 21:27:53 UTC
+linker version      : 7.10
+optional header     : 0x10B (PE32)
+image base          : 0x00400000
+entry point RVA     : 0x000572A4  in section .text
+section alignment   : 4096 / file alignment 512
+subsystem           : 2 Windows GUI  (version 4.0)
+OS version required : 4.0
+size of image       : 507904
+checksum in header  : 0x00000000
+dll characteristics : 0x0000 (none)
+data directories    : 16
+
+Rich header         : present, XOR key 0x344D7276, file offset 128..248
+  prodID   build    count    tool
+  0x0069   2067     1        (unlisted id)
+  0x000F   3077     2        Masm710
+  0x005F   3077     15       (unlisted id)
+  0x005D   2067     2        Linker 8.00
+  0x005D   2179     4        Linker 8.00
+  0x001C   9178     1        Cvtres 6.00
+  0x005D   3077     6        Linker 8.00
+  0x0004   8447     2        Linker 5.10 (VC++ 5.0)
+  0x005D   6030     3        Linker 8.00
+  0x0001   0        634      Import (linker-generated)
+  0x0060   3077     119      (unlisted id)
+  0x005A   3077     1        (unlisted id)
+
+VS_VERSIONINFO      : ABSENT
+
+section         vaddr      vsize     rawoff    rawsize  entropy  flags
+.text      0x00001000     395499 0x00000400     395776    6.197  CODE,EXECUTE,READ
+.rdata     0x00062000      91064 0x00060E00      91136    5.258  INITIALIZED_DATA,READ
+.data      0x00079000      10440 0x00077200       4096    4.672  INITIALIZED_DATA,READ,WRITE
+sum of raw section sizes: 491008 of 492032 file bytes (99.79 %)
+bytes after the last section: 0
+
+imports: 8 DLLs
+  OgreMain.dll          247 functions
+  audiere.dll             3 functions
+  Newton.dll             77 functions
+  KERNEL32.dll           12 functions
+  USER32.dll              2 functions
+  ole32.dll               4 functions
+  MSVCP71.dll            63 functions
+  MSVCR71.dll            60 functions
+  total imported functions: 468
+
+packer / protection magic scan: no hit
+first code section entropy: 6.197  (plain compiled code)
+entry point is in       : .text

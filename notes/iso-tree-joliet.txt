@@ -1,0 +1,18 @@
+namespace: Joliet
+path                                                                                 bytes    extent  recorded              tz
+/autorun.inf;1                                                                          88    544169  2007-11-29 11:11:56   +4
+/DirectX9.0c/                                                                                     27  2007-11-29 12:36:14   +4
+/Installer/                                                                                       28  2007-11-29 12:36:14   +4
+/setup.exe;1                                                                        303866    544170  2007-11-28 19:43:00   +4
+/DirectX9.0c/directx_9c_redist.exe;1                                              35113704       150  2007-11-28 17:53:46   +4
+/Installer/Installer.spf;1                                                               6     17296  2007-11-06 11:18:04   +4
+/Installer/license_it.txt;1                                                             54     17297  2007-04-16 15:17:54   +4
+/Installer/logo_installer.bmp;1                                                      86720     17298  2007-08-08 19:19:40   +4
+/Installer/Lucignolo.exe;1                                                      1078935840     17341  2007-11-22 00:26:50   +4
+/Installer/Lucignolo.ico;1                                                            5694    544166  2007-08-08 14:01:34   +4
+
+directories : 2
+files       : 8
+file bytes  : 1114445972
+file sectors: 544169
+image bytes : 1114767360
