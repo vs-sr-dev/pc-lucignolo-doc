@@ -2,7 +2,7 @@
 
 Written **before** any byte of `Lucignolo Il Videogioco.iso` was read by any
 tool in this session, and **never edited afterwards**. Scored in
-[the prediction-scoring chapter](14-prediction-scoring.md); wrong ones stay
+[the prediction-scoring chapter](12-prediction-scoring.md); wrong ones stay
 where they are.
 
 ## What was already known when these were written
